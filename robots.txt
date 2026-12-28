@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marmy0492-oss.github.io/voltivaro-website/sitemap.xml
